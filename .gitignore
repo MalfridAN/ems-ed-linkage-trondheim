@@ -1,0 +1,12 @@
+# Data, logs and output are not shared
+*.dta
+*.xlsx
+*.xls
+*.csv
+*.log
+*.smcl
+*.png
+*.eps
+*.gph
+Data/
+Output/
